@@ -1,0 +1,299 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #17201b;
+  background: #f4f6f1;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.topbar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto 18px;
+  max-width: 1280px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.topbar span {
+  color: #5f6962;
+  display: block;
+  margin-top: 6px;
+}
+
+.session-pill {
+  background: #e7efe6;
+  border: 1px solid #bed2bd;
+  border-radius: 999px;
+  color: #1d5b2d;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 2fr) minmax(320px, 1fr);
+  margin: 0 auto;
+  max-width: 1280px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #dce4db;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(35, 43, 38, 0.06);
+  padding: 18px;
+}
+
+.panel-title {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.panel-title h2 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.panel-title select {
+  margin-left: auto;
+}
+
+.quote-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(5, minmax(110px, 1fr));
+}
+
+.quote-grid div {
+  border-left: 3px solid #d8c160;
+  min-height: 72px;
+  padding: 8px 10px;
+}
+
+.quote-grid span,
+.review-item span,
+.loading,
+.tick-strip {
+  color: #647067;
+  font-size: 13px;
+}
+
+.quote-grid strong {
+  display: block;
+  font-size: 22px;
+  margin-top: 8px;
+}
+
+.up {
+  color: #087a3f;
+}
+
+.down {
+  color: #b92d2d;
+}
+
+.tick-strip {
+  border-top: 1px solid #e5ebe3;
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  min-height: 35px;
+  overflow: auto;
+  padding-top: 12px;
+  white-space: nowrap;
+}
+
+.order-ticket {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.segmented {
+  background: #eef2ec;
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+}
+
+.segmented button,
+.stepper button,
+.primary {
+  border: 0;
+  cursor: pointer;
+}
+
+.segmented button {
+  background: transparent;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.segmented .active {
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(25, 35, 30, 0.1);
+}
+
+label {
+  color: #4a554e;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+
+input,
+select {
+  border: 1px solid #cbd6ca;
+  border-radius: 6px;
+  min-height: 38px;
+  padding: 8px 10px;
+}
+
+.stepper {
+  display: grid;
+  grid-template-columns: 38px 1fr 38px;
+}
+
+.stepper input {
+  border-radius: 0;
+  text-align: right;
+}
+
+.stepper button {
+  align-items: center;
+  background: #eef2ec;
+  border: 1px solid #cbd6ca;
+  display: flex;
+  justify-content: center;
+}
+
+.stepper button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.stepper button:last-child {
+  border-radius: 0 6px 6px 0;
+}
+
+.primary {
+  background: #1f6f46;
+  border-radius: 6px;
+  color: #ffffff;
+  min-height: 40px;
+}
+
+.primary:disabled {
+  background: #9eaaa1;
+  cursor: not-allowed;
+}
+
+.warn {
+  color: #a35b00;
+  min-height: 20px;
+}
+
+.status {
+  color: #3d684d;
+  min-height: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e5ebe3;
+  padding: 10px 8px;
+  text-align: left;
+}
+
+th {
+  color: #667267;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.review-list {
+  display: grid;
+  gap: 10px;
+}
+
+.review-item {
+  align-items: center;
+  border-left: 4px solid #a3aca4;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+}
+
+.review-item.positive {
+  background: #eef8ef;
+  border-left-color: #1f8d48;
+}
+
+.review-item.negative {
+  background: #fff1f1;
+  border-left-color: #c83d3d;
+}
+
+.review-item.muted {
+  background: #f1f3f1;
+}
+
+.review-item strong,
+.review-item span {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    padding: 14px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dashboard-grid,
+  .quote-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
