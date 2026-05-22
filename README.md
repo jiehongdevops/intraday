@@ -2,6 +2,8 @@
 
 AI-ready monorepo for a Taiwan stock intraday trading dashboard with FastAPI backend rules, a thread-safe realtime pipeline, and a React TypeScript frontend.
 
+Project requirements are maintained in `AI_DayTrading_Development_Context.md`.
+
 ## Backend
 
 ```bash
